@@ -152,7 +152,7 @@ docs-check: docs-build journey-check missions-check bestiary-check corpus-check 
 
 # Reference tool stack (Ghidra, Heimdall, cross-build image): pinned versions are checked
 # by an external tooling repo. Delegated, never copied. Set INFRA= to its checkout.
-INFRA ?= $(HOME)/projects/common/tools/infrastructure
+INFRA ?=
 .PHONY: infra-stack-check
 infra-stack-check:
 	@test -f "$(INFRA)/Makefile" || { echo "tooling repo not found: $(INFRA) (set INFRA=)"; exit 1; }
